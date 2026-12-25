@@ -1,0 +1,16 @@
+# Source code stays out of this apps-only repository
+*.cpp
+*.h
+*.hpp
+*.kt
+*.java
+*.cs
+*.rs
+src/
+app/src/
+.gradle/
+build/
+*.keystore
+*.jks
+keystore.properties
+local.properties
